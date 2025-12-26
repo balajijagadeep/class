@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@college.edu",
+    "rollNumber": "CS2021001",
+    "department": "Computer Science",
+    "year": "4th Year",
+    "currentSemester": 8,
+    "phone": "+91 9876543210",
+    "attendance": {
+      "semester1": [
+        { "subject": "Mathematics I", "attended": 42, "total": 50, "percentage": 84 },
+        { "subject": "Physics", "attended": 45, "total": 50, "percentage": 90 },
+        { "subject": "Chemistry", "attended": 38, "total": 50, "percentage": 76 },
+        { "subject": "Engineering Drawing", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "Basic Electronics", "attended": 40, "total": 50, "percentage": 80 }
+      ],
+      "semester2": [
+        { "subject": "Mathematics II", "attended": 44, "total": 50, "percentage": 88 },
+        { "subject": "Data Structures", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Digital Logic", "attended": 41, "total": 50, "percentage": 82 },
+        { "subject": "C Programming", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "English Communication", "attended": 43, "total": 50, "percentage": 86 }
+      ],
+      "semester3": [
+        { "subject": "Algorithms", "attended": 45, "total": 50, "percentage": 90 },
+        { "subject": "Computer Organization", "attended": 42, "total": 50, "percentage": 84 },
+        { "subject": "Database Systems", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "Object Oriented Programming", "attended": 44, "total": 50, "percentage": 88 },
+        { "subject": "Discrete Mathematics", "attended": 40, "total": 50, "percentage": 80 }
+      ],
+      "semester4": [
+        { "subject": "Operating Systems", "attended": 43, "total": 50, "percentage": 86 },
+        { "subject": "Computer Networks", "attended": 45, "total": 50, "percentage": 90 },
+        { "subject": "Software Engineering", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Web Technologies", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "Theory of Computation", "attended": 41, "total": 50, "percentage": 82 }
+      ],
+      "semester5": [
+        { "subject": "Artificial Intelligence", "attended": 44, "total": 50, "percentage": 88 },
+        { "subject": "Compiler Design", "attended": 42, "total": 50, "percentage": 84 },
+        { "subject": "Machine Learning", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Cloud Computing", "attended": 45, "total": 50, "percentage": 90 },
+        { "subject": "Cyber Security", "attended": 43, "total": 50, "percentage": 86 }
+      ],
+      "semester6": [
+        { "subject": "Big Data Analytics", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "Internet of Things", "attended": 44, "total": 50, "percentage": 88 },
+        { "subject": "Blockchain Technology", "attended": 45, "total": 50, "percentage": 90 },
+        { "subject": "Mobile Application Development", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "DevOps", "attended": 42, "total": 50, "percentage": 84 }
+      ],
+      "semester7": [
+        { "subject": "Deep Learning", "attended": 45, "total": 50, "percentage": 90 },
+        { "subject": "Natural Language Processing", "attended": 43, "total": 50, "percentage": 86 },
+        { "subject": "Computer Vision", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "Distributed Systems", "attended": 44, "total": 50, "percentage": 88 },
+        { "subject": "Project Work I", "attended": 48, "total": 50, "percentage": 96 }
+      ],
+      "semester8": [
+        { "subject": "Quantum Computing", "attended": 40, "total": 45, "percentage": 89 },
+        { "subject": "Edge Computing", "attended": 42, "total": 45, "percentage": 93 },
+        { "subject": "Advanced Algorithms", "attended": 38, "total": 45, "percentage": 84 },
+        { "subject": "Research Methodology", "attended": 41, "total": 45, "percentage": 91 },
+        { "subject": "Project Work II", "attended": 44, "total": 45, "percentage": 98 }
+      ]
+    },
+    "examPerformance": {
+      "semester1": { "percentage": 82, "subjects": 5 },
+      "semester2": { "percentage": 89, "subjects": 5 },
+      "semester3": { "percentage": 87, "subjects": 5 },
+      "semester4": { "percentage": 89, "subjects": 5 },
+      "semester5": { "percentage": 89, "subjects": 5 },
+      "semester6": { "percentage": 90, "subjects": 5 },
+      "semester7": { "percentage": 90, "subjects": 5 },
+      "semester8": { "percentage": 91, "subjects": 5 }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Priya Patel",
+    "email": "priya.patel@college.edu",
+    "rollNumber": "CS2021002",
+    "department": "Computer Science",
+    "year": "4th Year",
+    "currentSemester": 8,
+    "phone": "+91 9876543211",
+    "attendance": {
+      "semester1": [
+        { "subject": "Mathematics I", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Physics", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Chemistry", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "Engineering Drawing", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Basic Electronics", "attended": 48, "total": 50, "percentage": 96 }
+      ],
+      "semester2": [
+        { "subject": "Mathematics II", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Data Structures", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Digital Logic", "attended": 46, "total": 50, "percentage": 92 },
+        { "subject": "C Programming", "attended": 50, "total": 50, "percentage": 100 },
+        { "subject": "English Communication", "attended": 48, "total": 50, "percentage": 96 }
+      ],
+      "semester3": [
+        { "subject": "Algorithms", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Computer Organization", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Database Systems", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Object Oriented Programming", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Discrete Mathematics", "attended": 46, "total": 50, "percentage": 92 }
+      ],
+      "semester4": [
+        { "subject": "Operating Systems", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Computer Networks", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Software Engineering", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Web Technologies", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Theory of Computation", "attended": 47, "total": 50, "percentage": 94 }
+      ],
+      "semester5": [
+        { "subject": "Artificial Intelligence", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Compiler Design", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Machine Learning", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Cloud Computing", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Cyber Security", "attended": 48, "total": 50, "percentage": 96 }
+      ],
+      "semester6": [
+        { "subject": "Big Data Analytics", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Internet of Things", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Blockchain Technology", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Mobile Application Development", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "DevOps", "attended": 47, "total": 50, "percentage": 94 }
+      ],
+      "semester7": [
+        { "subject": "Deep Learning", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Natural Language Processing", "attended": 47, "total": 50, "percentage": 94 },
+        { "subject": "Computer Vision", "attended": 49, "total": 50, "percentage": 98 },
+        { "subject": "Distributed Systems", "attended": 48, "total": 50, "percentage": 96 },
+        { "subject": "Project Work I", "attended": 50, "total": 50, "percentage": 100 }
+      ],
+      "semester8": [
+        { "subject": "Quantum Computing", "attended": 43, "total": 45, "percentage": 96 },
+        { "subject": "Edge Computing", "attended": 44, "total": 45, "percentage": 98 },
+        { "subject": "Advanced Algorithms", "attended": 42, "total": 45, "percentage": 93 },
+        { "subject": "Research Methodology", "attended": 44, "total": 45, "percentage": 98 },
+        { "subject": "Project Work II", "attended": 45, "total": 45, "percentage": 100 }
+      ]
+    },
+    "examPerformance": {
+      "semester1": { "percentage": 95, "subjects": 5 },
+      "semester2": { "percentage": 96, "subjects": 5 },
+      "semester3": { "percentage": 95, "subjects": 5 },
+      "semester4": { "percentage": 96, "subjects": 5 },
+      "semester5": { "percentage": 96, "subjects": 5 },
+      "semester6": { "percentage": 96, "subjects": 5 },
+      "semester7": { "percentage": 97, "subjects": 5 },
+      "semester8": { "percentage": 97, "subjects": 5 }
+    }
+  }
+]
